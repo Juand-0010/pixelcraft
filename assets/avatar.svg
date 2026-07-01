@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity=".15"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e2547"/>
+      <stop offset="100%" stop-color="#0e1226"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle glow -->
+  <circle cx="240" cy="260" r="220" fill="url(#bg)" opacity=".6"/>
+  <circle cx="240" cy="260" r="200" fill="none" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="8 6" opacity=".3"/>
+  <!-- Body -->
+  <ellipse cx="240" cy="420" rx="115" ry="70" fill="url(#suit)"/>
+  <!-- Hoodie/jacket purple accent -->
+  <path d="M155 390 Q175 340 240 350 Q305 340 325 390 L315 430 Q240 460 165 430Z" fill="#1a1d38"/>
+  <path d="M185 360 L220 380 L240 350 L260 380 L295 360 Q270 330 240 335 Q210 330 185 360Z" fill="#8b5cf6" opacity=".5"/>
+  <!-- Neck -->
+  <rect x="220" y="285" width="40" height="60" rx="14" fill="#c8a882"/>
+  <!-- Head -->
+  <ellipse cx="240" cy="240" rx="72" ry="80" fill="#c8a882"/>
+  <!-- Hair -->
+  <path d="M170 200 Q172 145 240 138 Q308 145 310 200 L305 175 Q270 145 240 148 Q210 145 175 175Z" fill="#1a0a2e"/>
+  <rect x="168" y="188" width="8" height="30" rx="4" fill="#1a0a2e"/>
+  <rect x="304" y="188" width="8" height="30" rx="4" fill="#1a0a2e"/>
+  <!-- Ears -->
+  <ellipse cx="168" cy="245" rx="14" ry="18" fill="#c8a882"/>
+  <ellipse cx="312" cy="245" rx="14" ry="18" fill="#c8a882"/>
+  <!-- Headphones band -->
+  <path d="M160 235 Q168 140 240 138 Q312 140 320 235" fill="none" stroke="#8b5cf6" stroke-width="10" stroke-linecap="round"/>
+  <!-- Headphone cups -->
+  <rect x="150" y="228" width="28" height="32" rx="8" fill="#8b5cf6"/>
+  <rect x="155" y="233" width="18" height="22" rx="5" fill="#6d28d9"/>
+  <rect x="302" y="228" width="28" height="32" rx="8" fill="#8b5cf6"/>
+  <rect x="307" y="233" width="18" height="22" rx="5" fill="#6d28d9"/>
+  <!-- Eyes -->
+  <ellipse cx="215" cy="248" rx="12" ry="13" fill="#1a0a2e"/>
+  <ellipse cx="265" cy="248" rx="12" ry="13" fill="#1a0a2e"/>
+  <circle cx="218" cy="244" r="4" fill="#fff"/>
+  <circle cx="268" cy="244" r="4" fill="#fff"/>
+  <circle cx="220" cy="243" r="2" fill="#22d3ee"/>
+  <circle cx="270" cy="243" r="2" fill="#22d3ee"/>
+  <!-- Eyebrows -->
+  <path d="M203 232 Q215 226 227 229" stroke="#1a0a2e" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M253 229 Q265 226 277 232" stroke="#1a0a2e" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Nose -->
+  <ellipse cx="240" cy="265" rx="6" ry="4" fill="#b8926a" opacity=".6"/>
+  <!-- Smile -->
+  <path d="M222 280 Q240 294 258 280" stroke="#9a6040" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- Controller in hands -->
+  <rect x="155" y="400" width="170" height="62" rx="28" fill="#1e2547"/>
+  <rect x="160" y="405" width="160" height="52" rx="24" fill="#252c4a"/>
+  <!-- D-pad -->
+  <rect x="178" y="423" width="10" height="26" rx="3" fill="#8b5cf6"/>
+  <rect x="171" y="430" width="24" height="12" rx="3" fill="#8b5cf6"/>
+  <!-- Buttons -->
+  <circle cx="285" cy="425" r="6" fill="#22d3ee"/>
+  <circle cx="300" cy="436" r="6" fill="#8b5cf6"/>
+  <circle cx="285" cy="447" r="6" fill="#fbbf24"/>
+  <circle cx="270" cy="436" r="6" fill="#ef4444"/>
+  <!-- Analog sticks -->
+  <circle cx="218" cy="446" r="9" fill="#1a1d38" stroke="#8b5cf6" stroke-width="2"/>
+  <circle cx="262" cy="418" r="9" fill="#1a1d38" stroke="#8b5cf6" stroke-width="2"/>
+  <!-- Start/select -->
+  <rect x="232" y="430" width="16" height="4" rx="2" fill="#64748b"/>
+  <!-- Floating puzzle pieces -->
+  <g opacity=".7">
+    <path d="M380 160 L400 160 L400 155 Q407 155 407 161 Q407 167 400 167 L400 180 L380 180 L380 175 Q373 175 373 169 Q373 163 380 163Z" fill="#fbbf24" opacity=".8"/>
+    <path d="M60 300 L80 300 L80 295 Q87 295 87 301 Q87 307 80 307 L80 320 L60 320 L60 315 Q53 315 53 309 Q53 303 60 303Z" fill="#22d3ee" opacity=".7"/>
+    <path d="M390 330 L406 330 L406 326 Q412 326 412 332 Q412 338 406 338 L406 348 L390 348 L390 344 Q384 344 384 338 Q384 332 390 332Z" fill="#8b5cf6" opacity=".6"/>
+  </g>
+  <!-- Pixel stars -->
+  <rect x="80" y="120" width="6" height="6" fill="#8b5cf6" opacity=".4"/>
+  <rect x="95" y="105" width="4" height="4" fill="#22d3ee" opacity=".3"/>
+  <rect x="370" y="100" width="5" height="5" fill="#fbbf24" opacity=".4"/>
+  <rect x="385" y="118" width="3" height="3" fill="#8b5cf6" opacity=".3"/>
+  <rect x="50" y="380" width="4" height="4" fill="#22d3ee" opacity=".4"/>
+  <rect x="415" y="260" width="5" height="5" fill="#fbbf24" opacity=".3"/>
+</svg>

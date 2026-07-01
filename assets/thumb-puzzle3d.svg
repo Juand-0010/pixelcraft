@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#1a1008"/>
+  <!-- Table surface -->
+  <rect x="0" y="280" width="640" height="80" fill="#3d2810"/>
+  <rect x="0" y="278" width="640" height="8" fill="#5c3e1a"/>
+  <!-- Ambient light glow -->
+  <ellipse cx="320" cy="200" rx="300" ry="200" fill="#fbbf24" opacity=".04"/>
+  <!-- Puzzle pieces scattered -->
+  <!-- Large assembled section - castle base -->
+  <path d="M160 220 L480 220 L480 280 L160 280Z" fill="#8b6543"/>
+  <path d="M160 220 L480 220 L480 228 L160 228Z" fill="#a07050"/>
+  <!-- Castle towers -->
+  <rect x="170" y="155" width="60" height="70" fill="#7a5535"/>
+  <rect x="410" y="155" width="60" height="70" fill="#7a5535"/>
+  <!-- Battlements -->
+  <rect x="170" y="148" width="12" height="14" fill="#7a5535"/>
+  <rect x="186" y="148" width="12" height="14" fill="#7a5535"/>
+  <rect x="202" y="148" width="12" height="14" fill="#7a5535"/>
+  <rect x="218" y="148" width="12" height="14" fill="#7a5535"/>
+  <rect x="410" y="148" width="12" height="14" fill="#7a5535"/>
+  <rect x="426" y="148" width="12" height="14" fill="#7a5535"/>
+  <rect x="442" y="148" width="12" height="14" fill="#7a5535"/>
+  <rect x="458" y="148" width="12" height="14" fill="#7a5535"/>
+  <!-- Castle wall -->
+  <rect x="230" y="185" width="180" height="35" fill="#7a5535"/>
+  <!-- Gate -->
+  <path d="M297 220 L297 192 Q320 178 343 192 L343 220Z" fill="#1a0a00"/>
+  <!-- Tower windows -->
+  <rect x="186" y="170" width="28" height="24" rx="12" fill="#1a0a00"/>
+  <rect x="426" y="170" width="28" height="24" rx="12" fill="#1a0a00"/>
+  <!-- Puzzle piece grid lines on assembled area -->
+  <line x1="220" y1="220" x2="220" y2="280" stroke="#6b4226" stroke-width="1.5" opacity=".6"/>
+  <line x1="280" y1="220" x2="280" y2="280" stroke="#6b4226" stroke-width="1.5" opacity=".6"/>
+  <line x1="340" y1="220" x2="340" y2="280" stroke="#6b4226" stroke-width="1.5" opacity=".6"/>
+  <line x1="400" y1="220" x2="400" y2="280" stroke="#6b4226" stroke-width="1.5" opacity=".6"/>
+  <line x1="160" y1="250" x2="480" y2="250" stroke="#6b4226" stroke-width="1.5" opacity=".6"/>
+  <!-- Loose puzzle pieces -->
+  <path d="M30 100 L80 100 L80 93 Q87 93 87 100 Q87 107 80 107 L80 150 L30 150 L30 143 Q23 143 23 136 Q23 129 30 129Z" fill="#fbbf24" opacity=".9"/>
+  <path d="M550 80 L600 80 L600 73 Q607 73 607 80 Q607 87 600 87 L600 130 L550 130 L550 123 Q543 123 543 116 Q543 109 550 109Z" fill="#a78bfa" opacity=".9"/>
+  <path d="M490 180 L530 180 L530 175 Q536 175 536 181 Q536 187 530 187 L530 220 L490 220 L490 215 Q484 215 484 209 Q484 203 490 203Z" fill="#22d3ee" opacity=".8"/>
+  <path d="M80 180 L120 180 L120 175 Q126 175 126 181 Q126 187 120 187 L120 220 L80 220 L80 215 Q74 215 74 209 Q74 203 80 203Z" fill="#f97316" opacity=".8"/>
+  <!-- Title overlay -->
+  <rect x="0" y="0" width="640" height="76" fill="rgba(0,0,0,0.6)"/>
+  <text x="24" y="36" font-family="system-ui,sans-serif" font-size="24" font-weight="900" fill="#fbbf24">CASTILLO MEDIEVAL 3D</text>
+  <text x="24" y="60" font-family="system-ui,sans-serif" font-size="16" fill="#fff" opacity=".9">Rompecabezas • 4000 piezas • TIMELAPSE</text>
+  <rect x="520" y="318" width="108" height="30" rx="6" fill="rgba(0,0,0,0.8)"/>
+  <text x="574" y="338" font-family="system-ui,sans-serif" font-size="14" fill="#fff" text-anchor="middle">1.1M vistas</text>
+</svg>

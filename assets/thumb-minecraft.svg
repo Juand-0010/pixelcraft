@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- Night sky -->
+  <rect width="640" height="360" fill="#0d1117"/>
+  <!-- Stars -->
+  <rect x="60" y="30" width="3" height="3" fill="#fff" opacity=".7"/>
+  <rect x="140" y="18" width="2" height="2" fill="#fff" opacity=".5"/>
+  <rect x="220" y="44" width="3" height="3" fill="#fff" opacity=".8"/>
+  <rect x="310" y="22" width="2" height="2" fill="#fff" opacity=".6"/>
+  <rect x="400" y="38" width="3" height="3" fill="#fff" opacity=".7"/>
+  <rect x="480" y="16" width="2" height="2" fill="#fff" opacity=".5"/>
+  <rect x="560" y="42" width="3" height="3" fill="#fff" opacity=".6"/>
+  <rect x="90" y="70" width="2" height="2" fill="#fff" opacity=".4"/>
+  <rect x="450" y="65" width="2" height="2" fill="#fff" opacity=".5"/>
+  <rect x="530" y="80" width="3" height="3" fill="#fff" opacity=".4"/>
+  <!-- Moon -->
+  <circle cx="560" cy="55" r="30" fill="#f0e68c"/>
+  <circle cx="572" cy="48" r="24" fill="#0d1117"/>
+  <!-- Ground - grass blocks -->
+  <rect x="0" y="240" width="640" height="120" fill="#3a5a28"/>
+  <rect x="0" y="240" width="640" height="20" fill="#5d8a3c"/>
+  <!-- Block pattern on ground -->
+  <rect x="0" y="240" width="640" height="4" fill="#4a7032"/>
+  <rect x="0" y="256" width="640" height="2" fill="#2d4820"/>
+  <!-- Pixel blocks / dirt layer -->
+  <rect x="0" y="260" width="640" height="100" fill="#6b4226"/>
+  <!-- Block grid -->
+  <rect x="0" y="260" width="640" height="2" fill="#52311c"/>
+  <rect x="0" y="280" width="640" height="2" fill="#52311c" opacity=".5"/>
+  <rect x="0" y="300" width="640" height="2" fill="#52311c" opacity=".4"/>
+  <line x1="80" y1="260" x2="80" y2="360" stroke="#52311c" stroke-width="2" opacity=".4"/>
+  <line x1="160" y1="260" x2="160" y2="360" stroke="#52311c" stroke-width="2" opacity=".4"/>
+  <line x1="240" y1="260" x2="240" y2="360" stroke="#52311c" stroke-width="2" opacity=".4"/>
+  <line x1="320" y1="260" x2="320" y2="360" stroke="#52311c" stroke-width="2" opacity=".4"/>
+  <line x1="400" y1="260" x2="400" y2="360" stroke="#52311c" stroke-width="2" opacity=".4"/>
+  <line x1="480" y1="260" x2="480" y2="360" stroke="#52311c" stroke-width="2" opacity=".4"/>
+  <line x1="560" y1="260" x2="560" y2="360" stroke="#52311c" stroke-width="2" opacity=".4"/>
+  <!-- Trees -->
+  <rect x="80" y="180" width="20" height="60" fill="#5d3a1a"/>
+  <rect x="55" y="120" width="70" height="80" fill="#2d6a18"/>
+  <rect x="60" y="105" width="60" height="25" fill="#3a8020"/>
+  <rect x="350" y="190" width="16" height="50" fill="#5d3a1a"/>
+  <rect x="328" y="138" width="60" height="68" fill="#2d6a18"/>
+  <rect x="335" y="122" width="46" height="22" fill="#3a8020"/>
+  <!-- House -->
+  <rect x="430" y="170" width="130" height="90" fill="#8b6543"/>
+  <polygon points="420,170 560,170 490,110" fill="#a05050"/>
+  <!-- House door -->
+  <rect x="476" y="220" width="28" height="40" fill="#5d3a1a"/>
+  <!-- House windows -->
+  <rect x="438" y="188" width="28" height="22" fill="#ffd700" opacity=".8"/>
+  <rect x="530" y="188" width="22" height="22" fill="#ffd700" opacity=".8"/>
+  <!-- Torches glow -->
+  <ellipse cx="430" cy="218" rx="15" ry="20" fill="#ff8c00" opacity=".25"/>
+  <rect x="427" y="212" width="6" height="12" fill="#ff8c00"/>
+  <ellipse cx="560" cy="218" rx="15" ry="20" fill="#ff8c00" opacity=".25"/>
+  <rect x="557" y="212" width="6" height="12" fill="#ff8c00"/>
+  <!-- Title overlay -->
+  <rect x="0" y="0" width="640" height="80" fill="rgba(0,0,0,0.55)"/>
+  <text x="24" y="36" font-family="'Courier New',monospace" font-size="28" font-weight="900" fill="#5d8a3c">MINECRAFT</text>
+  <text x="24" y="62" font-family="'Courier New',monospace" font-size="18" fill="#fff" opacity=".9">Hardcore Survival • DIA 100</text>
+  <!-- View count badge -->
+  <rect x="520" y="318" width="108" height="30" rx="6" fill="rgba(0,0,0,0.8)"/>
+  <text x="574" y="338" font-family="system-ui,sans-serif" font-size="14" fill="#fff" text-anchor="middle">2.4M vistas</text>
+</svg>

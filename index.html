@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelCraft | Videojuegos & Rompecabezas 3D</title>
+    <meta name="description" content="PixelCraft: creador de contenido especializado en videojuegos competitivos y rompecabezas 3D. Suscribete para no perderte ningun video." />
+    <meta name="theme-color" content="#8b5cf6" />
+    <meta property="og:title" content="PixelCraft | Videojuegos & Rompecabezas 3D" />
+    <meta property="og:description" content="Juego. Armo. Conquisto. Creador de contenido apasionado por los videojuegos y los rompecabezas 3D." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <!-- ── NAV ─────────────────────────────────────────── -->
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#inicio" aria-label="PixelCraft inicio">
+          <img src="assets/logo.svg" alt="" width="44" height="44" />
+          <span class="brand-name">PixelCraft</span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre-mi">Sobre mi</a>
+          <a href="#contenido">Contenido</a>
+          <a href="#videos">Videos</a>
+          <a href="#plataformas">Plataformas</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="social-icons">
+            <a href="#" aria-label="YouTube" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitch" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M11.6 5.6H13v4.4h-1.4zm3.8 0H17v4.4h-1.6zM2.4 0L0 2.8v18.4h6V24l3.2-2.8H13l6.4-6.4V0zm15.2 14.8-2.6 2.4h-4L9 19.2V17.2H4V2h13.6z"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M19.6 3.3a4.9 4.9 0 0 1-4.9-4.9V0h-3.3v13.2a2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2c.2 0 .5 0 .7.1V7.9c-.2 0-.5-.1-.7-.1a5.3 5.3 0 0 0-5.3 5.3 5.3 5.3 0 0 0 5.3 5.3 5.3 5.3 0 0 0 5.3-5.3V8.1a8.2 8.2 0 0 0 4.9 1.6V6.3a4.9 4.9 0 0 1-4.9-3z"/></svg>
+            </a>
+          </div>
+          <a href="#plataformas" class="btn-primary">Suscribite</a>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Mobile overlay -->
+    <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+      <nav class="mobile-nav">
+        <a href="#inicio" class="mobile-link">Inicio</a>
+        <a href="#sobre-mi" class="mobile-link">Sobre mi</a>
+        <a href="#contenido" class="mobile-link">Contenido</a>
+        <a href="#videos" class="mobile-link">Videos</a>
+        <a href="#plataformas" class="mobile-link">Plataformas</a>
+        <a href="#plataformas" class="btn-primary mobile-cta">Suscribite</a>
+      </nav>
+    </div>
+
+    <main>
+
+      <!-- ── HERO ──────────────────────────────────────── -->
+      <section class="hero" id="inicio">
+        <div class="hero-bg">
+          <div class="orb orb-purple"></div>
+          <div class="orb orb-cyan"></div>
+          <div class="pixel-grid"></div>
+        </div>
+
+        <div class="hero-content reveal">
+          <span class="eyebrow">Videojuegos &amp; Rompecabezas 3D</span>
+          <h1>Juego.<br />Armo.<br />Conquisto.</h1>
+          <p>
+            Creador de contenido apasionado por los videojuegos competitivos
+            y el arte de armar rompecabezas 3D desde cero. Cada video es un
+            nuevo reto, cada pieza un paso mas cerca de la victoria.
+          </p>
+          <div class="hero-actions">
+            <a href="#videos" class="btn-primary btn-lg">Ver contenido</a>
+            <a href="#sobre-mi" class="btn-ghost btn-lg">Sobre mi</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-wrapper">
+            <img src="assets/avatar.svg" alt="PixelCraft avatar" />
+            <div class="avatar-badge badge-gaming">🎮 Gaming</div>
+            <div class="avatar-badge badge-puzzle">🧩 Puzzles 3D</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── STATS ─────────────────────────────────────── -->
+      <section class="stats-band reveal" aria-label="Estadisticas del canal">
+        <div class="stat">
+          <strong class="stat-number">340K</strong>
+          <span>Suscriptores</span>
+        </div>
+        <div class="stat">
+          <strong class="stat-number">18M+</strong>
+          <span>Vistas totales</span>
+        </div>
+        <div class="stat">
+          <strong class="stat-number">420+</strong>
+          <span>Videos publicados</span>
+        </div>
+        <div class="stat">
+          <strong class="stat-number">90+</strong>
+          <span>Puzzles 3D armados</span>
+        </div>
+      </section>
+
+      <!-- ── ABOUT ──────────────────────────────────────── -->
+      <section class="about-section" id="sobre-mi">
+        <div class="about-text reveal">
+          <p class="eyebrow">Quien soy</p>
+          <h2>Un gamer que<br />tambien arma puzzles</h2>
+          <p>
+            Llevo mas de 8 anos creando contenido sobre videojuegos: desde
+            survival en Minecraft hasta los challenges mas dificiles de los
+            Soulslike. Pero hace 4 anos descubri los rompecabezas 3D y me
+            enamore del proceso: la paciencia, la precision y la satisfaccion
+            de ver la ultima pieza encajar.
+          </p>
+          <p>
+            Hoy combino ambos mundos en este canal, donde cada video es una
+            aventura diferente. Bienvenido a PixelCraft.
+          </p>
+          <div class="about-chips">
+            <span class="chip">🎮 Videojuegos</span>
+            <span class="chip">🧩 Puzzles 3D</span>
+            <span class="chip">🏆 Challenges</span>
+            <span class="chip">⏱ Timelapses</span>
+            <span class="chip">🔴 Streams</span>
+          </div>
+        </div>
+
+        <div class="about-visual reveal">
+          <div class="avatar-card">
+            <img src="assets/avatar.svg" alt="" />
+            <div class="float-card float-top">
+              <span class="float-icon">🎮</span>
+              <div>
+                <strong>8+ anos</strong>
+                <small>creando contenido</small>
+              </div>
+            </div>
+            <div class="float-card float-bottom">
+              <span class="float-icon">🧩</span>
+              <div>
+                <strong>90+ puzzles</strong>
+                <small>armados en camara</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── CONTENT CATEGORIES ─────────────────────────── -->
+      <section class="content-section" id="contenido">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Lo que encontraras</p>
+          <h2>Dos mundos, un canal</h2>
+        </div>
+
+        <div class="categories-grid">
+          <article class="category-card card-gaming reveal">
+            <div class="category-icon">
+              <img src="assets/controller.svg" alt="" width="100" height="66" />
+            </div>
+            <div class="category-body">
+              <h3>Videojuegos</h3>
+              <p>
+                Desde supervivencia extrema en Minecraft hasta challenges
+                imposibles en Elden Ring. Gameplays sin filtros, estrategias
+                reales y mucho humor.
+              </p>
+              <ul class="category-list">
+                <li>Survival &amp; Hardcore</li>
+                <li>Boss Rush Challenges</li>
+                <li>Reviews y analisis</li>
+                <li>Streams en vivo</li>
+              </ul>
+              <a href="#videos" class="btn-category">Ver videos de gaming</a>
+            </div>
+            <div class="card-glow glow-purple"></div>
+          </article>
+
+          <article class="category-card card-puzzle reveal">
+            <div class="category-icon">
+              <img src="assets/puzzle-icon.svg" alt="" width="100" height="100" />
+            </div>
+            <div class="category-body">
+              <h3>Rompecabezas 3D</h3>
+              <p>
+                Desde 500 hasta 9000 piezas. Timelapses hipnoticos, el
+                proceso completo y los trucos que aprendes solo despues
+                de armar decenas de puzzles.
+              </p>
+              <ul class="category-list">
+                <li>Timelapses completos</li>
+                <li>Puzzles de 5000+ piezas</li>
+                <li>Tips y tecnicas</li>
+                <li>Edicion limitada</li>
+              </ul>
+              <a href="#videos" class="btn-category">Ver videos de puzzles</a>
+            </div>
+            <div class="card-glow glow-gold"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ── VIDEOS ──────────────────────────────────────── -->
+      <section class="videos-section" id="videos">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contenido reciente</p>
+          <h2>Ultimos videos</h2>
+        </div>
+
+        <div class="video-filters reveal" role="tablist" aria-label="Filtro de videos">
+          <button class="vfilter active" data-filter="todos">Todos</button>
+          <button class="vfilter" data-filter="gaming">Gaming</button>
+          <button class="vfilter" data-filter="puzzle">Puzzles 3D</button>
+        </div>
+
+        <div class="videos-grid" id="videosGrid">
+
+          <article class="video-card" data-cat="gaming">
+            <a href="#" class="thumb-link">
+              <div class="thumb-wrapper">
+                <img src="assets/thumb-minecraft.svg" alt="Minecraft Hardcore Dia 100" loading="lazy" />
+                <span class="duration">24:18</span>
+                <div class="play-overlay">
+                  <div class="play-btn" aria-hidden="true">&#9654;</div>
+                </div>
+                <span class="cat-badge badge-g">Gaming</span>
+              </div>
+            </a>
+            <div class="video-info">
+              <h3>Minecraft Hardcore – Dia 100 ¿Sobrevivire?</h3>
+              <div class="video-meta">
+                <span>2.4M vistas</span>
+                <span>hace 5 dias</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card" data-cat="puzzle">
+            <a href="#" class="thumb-link">
+              <div class="thumb-wrapper">
+                <img src="assets/thumb-puzzle3d.svg" alt="Castillo Medieval 3D" loading="lazy" />
+                <span class="duration">18:42</span>
+                <div class="play-overlay">
+                  <div class="play-btn" aria-hidden="true">&#9654;</div>
+                </div>
+                <span class="cat-badge badge-p">Puzzle 3D</span>
+              </div>
+            </a>
+            <div class="video-info">
+              <h3>Castillo Medieval 3D – 4000 pzs – TIMELAPSE</h3>
+              <div class="video-meta">
+                <span>1.1M vistas</span>
+                <span>hace 2 semanas</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card" data-cat="gaming">
+            <a href="#" class="thumb-link">
+              <div class="thumb-wrapper">
+                <img src="assets/thumb-eldenring.svg" alt="Elden Ring todos los jefes" loading="lazy" />
+                <span class="duration">1:12:55</span>
+                <div class="play-overlay">
+                  <div class="play-btn" aria-hidden="true">&#9654;</div>
+                </div>
+                <span class="cat-badge badge-g">Gaming</span>
+              </div>
+            </a>
+            <div class="video-info">
+              <h3>Elden Ring – TODOS los jefes sin recibir dano</h3>
+              <div class="video-meta">
+                <span>890K vistas</span>
+                <span>hace 1 mes</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card" data-cat="puzzle">
+            <a href="#" class="thumb-link">
+              <div class="thumb-wrapper">
+                <img src="assets/thumb-skyline.svg" alt="NYC Skyline 3D 9000 piezas" loading="lazy" />
+                <span class="duration">22:07</span>
+                <div class="play-overlay">
+                  <div class="play-btn" aria-hidden="true">&#9654;</div>
+                </div>
+                <span class="cat-badge badge-p">Puzzle 3D</span>
+              </div>
+            </a>
+            <div class="video-info">
+              <h3>NYC Skyline 3D – 9000 piezas – 72 horas de armado</h3>
+              <div class="video-meta">
+                <span>650K vistas</span>
+                <span>hace 1 mes</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ── PLATFORMS ──────────────────────────────────── -->
+      <section class="platforms-section" id="plataformas">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Donde encontrarme</p>
+          <h2>Sigueme en todas las plataformas</h2>
+        </div>
+
+        <div class="platforms-grid">
+
+          <article class="platform-card reveal">
+            <div class="platform-icon yt">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+            </div>
+            <h3>YouTube</h3>
+            <p class="platform-stat">340K suscriptores</p>
+            <p class="platform-desc">Videos semanales, gameplays, timelapses y mucho mas.</p>
+            <a href="#" class="btn-platform">Suscribirse</a>
+          </article>
+
+          <article class="platform-card reveal">
+            <div class="platform-icon tw">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M11.6 5.6H13v4.4h-1.4zm3.8 0H17v4.4h-1.6zM2.4 0L0 2.8v18.4h6V24l3.2-2.8H13l6.4-6.4V0zm15.2 14.8-2.6 2.4h-4L9 19.2V17.2H4V2h13.6z"/></svg>
+            </div>
+            <h3>Twitch</h3>
+            <p class="platform-stat">85K seguidores</p>
+            <p class="platform-desc">Streams en vivo: gaming, puzzles y sesiones con la comunidad.</p>
+            <a href="#" class="btn-platform">Seguir</a>
+          </article>
+
+          <article class="platform-card reveal">
+            <div class="platform-icon tt">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M19.6 3.3a4.9 4.9 0 0 1-4.9-4.9V0h-3.3v13.2a2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2c.2 0 .5 0 .7.1V7.9c-.2 0-.5-.1-.7-.1a5.3 5.3 0 0 0-5.3 5.3 5.3 5.3 0 0 0 5.3 5.3 5.3 5.3 0 0 0 5.3-5.3V8.1a8.2 8.2 0 0 0 4.9 1.6V6.3a4.9 4.9 0 0 1-4.9-3z"/></svg>
+            </div>
+            <h3>TikTok</h3>
+            <p class="platform-stat">210K seguidores</p>
+            <p class="platform-desc">Clips cortos, momentos epicos y puzzles en formato rapido.</p>
+            <a href="#" class="btn-platform">Seguir</a>
+          </article>
+
+          <article class="platform-card reveal">
+            <div class="platform-icon ig">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8 0 3.2 0 3.6-.1 4.8-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12c0-3.2 0-3.6.1-4.8C2.4 3.9 4 2.3 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12c0 3.3 0 3.7.1 4.9.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24c3.3 0 3.7 0 4.9-.1 4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9 0-3.3 0-3.7-.1-4.9C23.7 2.7 21.3.3 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
+            </div>
+            <h3>Instagram</h3>
+            <p class="platform-stat">95K seguidores</p>
+            <p class="platform-desc">Behind the scenes, fotos de los puzzles terminados y gaming.</p>
+            <a href="#" class="btn-platform">Seguir</a>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ── FOOTER ─────────────────────────────────────── -->
+    <footer class="footer" id="contacto">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#inicio">
+            <img src="assets/logo.svg" alt="" width="36" height="36" />
+            <span class="brand-name">PixelCraft</span>
+          </a>
+          <p>Juego. Armo. Conquisto.</p>
+        </div>
+        <nav class="footer-links" aria-label="Links del footer">
+          <a href="#sobre-mi">Sobre mi</a>
+          <a href="#contenido">Contenido</a>
+          <a href="#videos">Videos</a>
+          <a href="#plataformas">Plataformas</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" aria-label="YouTube" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitch" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M11.6 5.6H13v4.4h-1.4zm3.8 0H17v4.4h-1.6zM2.4 0L0 2.8v18.4h6V24l3.2-2.8H13l6.4-6.4V0zm15.2 14.8-2.6 2.4h-4L9 19.2V17.2H4V2h13.6z"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M19.6 3.3a4.9 4.9 0 0 1-4.9-4.9V0h-3.3v13.2a2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2c.2 0 .5 0 .7.1V7.9c-.2 0-.5-.1-.7-.1a5.3 5.3 0 0 0-5.3 5.3 5.3 5.3 0 0 0 5.3 5.3 5.3 5.3 0 0 0 5.3-5.3V8.1a8.2 8.2 0 0 0 4.9 1.6V6.3a4.9 4.9 0 0 1-4.9-3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8 0 3.2 0 3.6-.1 4.8-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12c0-3.2 0-3.6.1-4.8C2.4 3.9 4 2.3 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12c0 3.3 0 3.7.1 4.9.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24c3.3 0 3.7 0 4.9-.1 4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9 0-3.3 0-3.7-.1-4.9C23.7 2.7 21.3.3 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2025 PixelCraft. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

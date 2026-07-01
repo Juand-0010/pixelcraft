@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020818"/>
+      <stop offset="60%" stop-color="#061230"/>
+      <stop offset="100%" stop-color="#0a1a48"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d2060"/>
+      <stop offset="100%" stop-color="#020c28"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <!-- Stars -->
+  <circle cx="50" cy="30" r="1.5" fill="#fff" opacity=".8"/>
+  <circle cx="120" cy="18" r="1" fill="#fff" opacity=".6"/>
+  <circle cx="200" cy="45" r="1.5" fill="#fff" opacity=".7"/>
+  <circle cx="280" cy="22" r="1" fill="#fff" opacity=".5"/>
+  <circle cx="380" cy="38" r="1.5" fill="#fff" opacity=".8"/>
+  <circle cx="460" cy="14" r="1" fill="#fff" opacity=".6"/>
+  <circle cx="550" cy="42" r="1.5" fill="#fff" opacity=".7"/>
+  <circle cx="88" cy="62" r="1" fill="#fff" opacity=".4"/>
+  <circle cx="430" cy="58" r="1.5" fill="#fff" opacity=".5"/>
+  <circle cx="510" cy="75" r="1" fill="#fff" opacity=".4"/>
+  <circle cx="610" cy="28" r="1.5" fill="#fff" opacity=".6"/>
+  <!-- Cyan aurora tint -->
+  <ellipse cx="320" cy="100" rx="280" ry="60" fill="#22d3ee" opacity=".04"/>
+  <!-- Skyline buildings -->
+  <!-- Building 1 - Empire State style -->
+  <rect x="60" y="120" width="55" height="180" fill="#0d1b40"/>
+  <rect x="70" y="100" width="35" height="30" fill="#0f2048"/>
+  <rect x="80" y="88" width="15" height="20" fill="#122358"/>
+  <rect x="87" y="78" width="5" height="16" fill="#22d3ee" opacity=".8"/>
+  <!-- Building 2 -->
+  <rect x="128" y="148" width="48" height="152" fill="#0b1836"/>
+  <rect x="134" y="134" width="36" height="22" fill="#0d1e42"/>
+  <!-- Building 3 -->
+  <rect x="188" y="130" width="60" height="170" fill="#0e1f46"/>
+  <rect x="196" y="110" width="44" height="28" fill="#101f44"/>
+  <rect x="208" y="98" width="20" height="18" fill="#122048"/>
+  <!-- Building 4 - One World Trade style -->
+  <polygon points="260,300 278,300 290,140 268,130 246,140" fill="#0c1a3e"/>
+  <rect x="264" y="128" width="8" height="30" fill="#22d3ee" opacity=".7"/>
+  <!-- Building 5 -->
+  <rect x="298" y="155" width="52" height="145" fill="#0d1a40"/>
+  <rect x="305" y="140" width="38" height="22" fill="#0e1c42"/>
+  <!-- Building 6 -->
+  <rect x="362" y="142" width="65" height="158" fill="#0b1836"/>
+  <rect x="370" y="122" width="49" height="28" fill="#0d1a3e"/>
+  <rect x="380" y="108" width="29" height="22" fill="#0f1e44"/>
+  <!-- Building 7 -->
+  <rect x="438" y="160" width="45" height="140" fill="#0c1a3e"/>
+  <!-- Building 8 -->
+  <rect x="494" y="138" width="58" height="162" fill="#0d1b42"/>
+  <rect x="502" y="118" width="42" height="28" fill="#0e1c40"/>
+  <rect x="516" y="104" width="16" height="22" fill="#101f44"/>
+  <rect x="523" y="96" width="4" height="16" fill="#22d3ee" opacity=".8"/>
+  <!-- Building 9 -->
+  <rect x="564" y="152" width="50" height="148" fill="#0b1836"/>
+  <!-- Windows - lit up gold and cyan -->
+  <rect x="68" y="128" width="8" height="6" fill="#fbbf24" opacity=".8"/>
+  <rect x="82" y="128" width="8" height="6" fill="#fbbf24" opacity=".6"/>
+  <rect x="96" y="128" width="8" height="6" fill="#22d3ee" opacity=".7"/>
+  <rect x="68" y="142" width="8" height="6" fill="#22d3ee" opacity=".5"/>
+  <rect x="82" y="142" width="8" height="6" fill="#fbbf24" opacity=".7"/>
+  <rect x="140" y="160" width="8" height="6" fill="#fbbf24" opacity=".7"/>
+  <rect x="155" y="160" width="8" height="6" fill="#fbbf24" opacity=".5"/>
+  <rect x="140" y="174" width="8" height="6" fill="#22d3ee" opacity=".6"/>
+  <rect x="196" y="138" width="10" height="7" fill="#fbbf24" opacity=".7"/>
+  <rect x="212" y="138" width="10" height="7" fill="#fbbf24" opacity=".5"/>
+  <rect x="228" y="138" width="10" height="7" fill="#22d3ee" opacity=".6"/>
+  <rect x="196" y="152" width="10" height="7" fill="#22d3ee" opacity=".5"/>
+  <rect x="310" y="165" width="8" height="6" fill="#fbbf24" opacity=".7"/>
+  <rect x="325" y="165" width="8" height="6" fill="#22d3ee" opacity=".6"/>
+  <rect x="340" y="165" width="8" height="6" fill="#fbbf24" opacity=".5"/>
+  <rect x="372" y="150" width="10" height="7" fill="#fbbf24" opacity=".8"/>
+  <rect x="390" y="150" width="10" height="7" fill="#22d3ee" opacity=".6"/>
+  <rect x="408" y="150" width="10" height="7" fill="#fbbf24" opacity=".5"/>
+  <rect x="446" y="170" width="8" height="6" fill="#22d3ee" opacity=".7"/>
+  <rect x="460" y="170" width="8" height="6" fill="#fbbf24" opacity=".6"/>
+  <rect x="504" y="145" width="9" height="7" fill="#fbbf24" opacity=".7"/>
+  <rect x="520" y="145" width="9" height="7" fill="#22d3ee" opacity=".6"/>
+  <rect x="536" y="145" width="9" height="7" fill="#fbbf24" opacity=".5"/>
+  <rect x="574" y="160" width="8" height="6" fill="#fbbf24" opacity=".6"/>
+  <rect x="590" y="160" width="8" height="6" fill="#22d3ee" opacity=".5"/>
+  <!-- Water reflection -->
+  <rect x="0" y="300" width="640" height="60" fill="url(#water)"/>
+  <!-- Reflection shimmer -->
+  <ellipse cx="320" cy="310" rx="200" ry="25" fill="#22d3ee" opacity=".06"/>
+  <!-- Puzzle piece grid overlay on water -->
+  <line x1="0" y1="308" x2="640" y2="308" stroke="#22d3ee" stroke-width="1" opacity=".15"/>
+  <line x1="0" y1="328" x2="640" y2="328" stroke="#22d3ee" stroke-width="1" opacity=".1"/>
+  <line x1="0" y1="348" x2="640" y2="348" stroke="#22d3ee" stroke-width="1" opacity=".07"/>
+  <!-- Title overlay -->
+  <rect x="0" y="0" width="640" height="76" fill="rgba(0,0,0,0.65)"/>
+  <text x="24" y="36" font-family="system-ui,sans-serif" font-size="24" font-weight="900" fill="#22d3ee">NYC SKYLINE 3D</text>
+  <text x="24" y="60" font-family="system-ui,sans-serif" font-size="16" fill="#fff" opacity=".9">9000 piezas • 72 horas • Timelapse completo</text>
+  <rect x="520" y="318" width="108" height="30" rx="6" fill="rgba(0,0,0,0.8)"/>
+  <text x="574" y="338" font-family="system-ui,sans-serif" font-size="14" fill="#fff" text-anchor="middle">650K vistas</text>
+</svg>
